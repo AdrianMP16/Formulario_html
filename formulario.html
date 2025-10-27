@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario</title>
+    <link rel="stylesheet" href="estilo_f.css">
+</head>
+<body>
+    <div class="form-container">
+        <h1>Formulario de Registro</h1>
+        <h2><span>Realizado por: </span><i style="color: rgb(250,35,168);">Mateo Piedra</i></h2>
+        <form action="#" method="post" enctype="multipart/form-data">
+            <label>Nombre completo:</label>
+            <input type="text" name="nombre" placeholder="Ingresa tu nombre" required>
+            <label>Contraseña: </label>
+            <input type="password" name="clave" placeholder="Crea una contraseña" required>
+            <label>Correo electronico:</label>
+            <input type="email" name="correo" placeholder="usuario@gmail.com" required>
+            <label>Edad:</label>
+            <input type="number" name="edad" required>
+            <label>Teléfono:<label>
+            <input type="tel" name="telefono" placeholder="+598..." required>
+            <label>Página web:</label>
+            <input type="url" name="pag-web" placeholder="https://susitio.com">
+            <label>Fecha de Nacimiento:</label>
+            <input type="date" name="nacimiento">
+            <label>Hora de cita:</label>
+            <input type="time" name="hora-cita">
+            <label>Fecha y hora del evento:</label>
+            <input type="datetime" name="fecha-hora">
+            <label>Mes de pago:</label>
+            <input type="month" name="mes-pago">
+            <label>Semana actual:</label>
+            <input type="week" name="semana">
+            <label>Color favorito</label>
+            <input type="color" name="color-fav">
+            <label>Nivel de satisfaccion:</label>
+            <input type="range" name="nivel" min="0" max="10">
+            <label>Genero:</label>
+            <div class="radio-group">
+                <label><input type="radio" name="genero" values="M">Masculino</label>
+                <label><input type="radio" name="genero" values="F">Femenino</label>
+            </div>
+            <label>Intereses:</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="intereses" values="tecnologia">Tecnologia</label>
+                <label><input type="checkbox" name="intereses" values="deporte">Deporte</label>
+                <label><input type="checkbox" name="intereses" values="arte">Arte</label>
+            </div>
+            <label>Subir archivo: </label>
+            <input type="file" name="foto">
+            <input type="hidden" name="id" value="001">
+            <div class="buttons">
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Borrar">
+            </div>
+        </form>
+    </div>
+</body>
+</html>
